@@ -1,521 +1,951 @@
-<!DOCTYPE html>
+<!doctype html>
+
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Luis De Avila · backend & ia</title>
-    
-    <!-- Meta tags -->
-    <meta name="description" content="Estudiante de Ingeniería en Sistemas · 9no semestre · Especializado en Python, JavaScript e IA">
-    <meta name="author" content="Luis Alberto De Ávila">
-    
-    <!-- Fonts premium -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-    <!-- ========== FONDO DE PARTÍCULAS SUTIL ========== -->
-    <div class="noise"></div>
-    <div class="gradient-bg"></div>
-    
-    <!-- ========== NAVEGACIÓN LATERAL ========== -->
-    <nav class="side-nav">
-        <div class="nav-logo">
-            <span>L.</span>
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="#6001d2" name="theme-color" />
+    <meta
+      content="Luis De Avila · Ingeniería en Sistemas, USC. Materias finalizadas y pendiente de grado. Backend, inteligencia artificial y sistemas · Cali, Colombia."
+      name="description"
+    />
+    <meta content="Luis Alberto De Ávila" name="author" />
+    <title>Luis De Avila · Backend &amp; IA · Luis! Respuestas</title>
+    <link crossorigin="" href="https://s.yimg.com" rel="preconnect" />
+    <link
+      as="font"
+      crossorigin=""
+      href="https://s.yimg.com/bw/fonts/yahoo-product-sans-vf.woff2"
+      rel="preload"
+      type="font/woff2"
+    />
+    <link href="assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="css/styles.css" rel="stylesheet" />
+    <script defer="" src="js/main.js"></script>
+  </head>
+  <body id="home">
+    <a class="skip-link" href="#main-content">Saltar al contenido</a>
+    <!-- Iconos locales, sin librerías externas. -->
+    <svg aria-hidden="true" class="svg-defs" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="icon-search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5"></circle>
+        <path d="m16 16 4.5 4.5"></path>
+      </symbol>
+      <symbol id="icon-copy" viewBox="0 0 24 24">
+        <rect height="13" rx="2" width="13" x="8" y="8"></rect>
+        <path d="M16 8V3H3v13h5"></path>
+      </symbol>
+    </svg>
+    <header class="site-header">
+      <div class="site-width masthead">
+        <a aria-label="Luis Respuestas, inicio" class="wordmark" href="#home"
+          ><span class="wordmark-name"
+            >luis<span class="wordmark-exclamation">!</span></span
+          ><span class="wordmark-subtitle">respuestas</span></a
+        >
+        <form
+          action="#projects"
+          aria-label="Buscar en el portafolio"
+          class="search-form"
+          role="search"
+        >
+          <label class="search-label" for="project-search"
+            >¿A qué sección quieres ir?</label
+          >
+          <div class="search-combobox">
+            <div class="search-field">
+              <svg aria-hidden="true" class="icon">
+                <use href="#icon-search"></use>
+              </svg>
+              <input
+                aria-autocomplete="list"
+                aria-controls="search-suggestions"
+                aria-describedby="search-hint search-keyboard-help"
+                aria-expanded="false"
+                autocomplete="off"
+                id="project-search"
+                name="q"
+                placeholder="Proyectos, sobre mí, tecnologías…"
+                role="combobox"
+                spellcheck="false"
+                type="search"
+              />
+              <button
+                aria-label="Buscar en proyectos"
+                class="search-submit"
+                type="submit"
+              >
+                Buscar
+              </button>
+            </div>
+            <div class="search-dropdown" hidden="" id="search-dropdown">
+              <span class="suggestions-heading" id="suggestions-heading"
+                >Elige una sección para ir directamente</span
+              >
+              <ul
+                aria-label="Sugerencias de búsqueda"
+                id="search-suggestions"
+                role="listbox"
+              ></ul>
+            </div>
+          </div>
+          <span class="search-hint" id="search-hint"
+            >Haz clic para ir a una sección o escribe para buscar
+            proyectos.</span
+          >
+          <span class="visually-hidden" id="search-keyboard-help"
+            >Usa las flechas para elegir, Enter para ir y Escape para
+            cerrar.</span
+          >
+          <span
+            aria-live="polite"
+            class="visually-hidden"
+            id="suggestions-status"
+            role="status"
+          ></span>
+        </form>
+        <a
+          class="header-github"
+          href="https://github.com/Luxury213"
+          rel="noopener noreferrer"
+          target="_blank"
+          >GitHub</a
+        >
+      </div>
+      <noscript
+        ><nav aria-label="Secciones" class="site-width fallback-nav">
+          <a href="#projects">Proyectos</a><a href="#about">Sobre mí</a
+          ><a href="#skills">Tecnologías</a><a href="#analytics">Analytics</a
+          ><a href="#contact">Contacto</a>
+        </nav></noscript
+      >
+    </header>
+    <main class="site-width content-column" id="main-content" tabindex="-1">
+      <div class="intro-stage">
+        <section aria-labelledby="welcome-title" class="intro" tabindex="-1">
+          <h1 id="welcome-title">Luis De Avila<span>Backend &amp; IA</span></h1>
+          <p class="intro-education">Ingeniería en Sistemas · USC</p>
+          <p class="academic-status">
+            <span aria-hidden="true">✓</span>Materias finalizadas · Pendiente de
+            grado
+          </p>
+          <p>
+            Transformo ideas en código: inteligencia artificial, automatización
+            y sistemas.
+          </p>
+          <div class="intro-stack" aria-labelledby="intro-stack-label">
+            <p class="intro-stack-label" id="intro-stack-label">
+              ¿Con qué lo construyo?
+            </p>
+            <ul class="intro-tech-list">
+              <li>
+                <a
+                  class="intro-tech-link"
+                  href="#projects"
+                  data-tech-query="Python"
+                  aria-label="Ver proyectos con Python"
+                  >Python</a
+                >
+              </li>
+              <li>
+                <a
+                  class="intro-tech-link"
+                  href="#skills"
+                  aria-label="Explorar JavaScript y mis tecnologías"
+                  >JavaScript</a
+                >
+              </li>
+              <li>
+                <a
+                  class="intro-tech-link"
+                  href="#projects"
+                  data-tech-query="FastAPI"
+                  aria-label="Ver proyectos con FastAPI"
+                  >FastAPI</a
+                >
+              </li>
+              <li>
+                <a
+                  class="intro-tech-link"
+                  href="#projects"
+                  data-tech-query="PyTorch"
+                  aria-label="Ver proyectos con PyTorch"
+                  >PyTorch</a
+                >
+              </li>
+              <li>
+                <a
+                  class="intro-tech-link"
+                  href="#projects"
+                  data-tech-query="C++"
+                  aria-label="Ver proyectos con C y C++"
+                  >C / C++</a
+                >
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <section
+        aria-labelledby="projects-title"
+        class="projects-section"
+        id="projects"
+        tabindex="-1"
+      >
+        <nav aria-label="Ubicación en el portafolio" class="section-breadcrumb">
+          <a href="#home">Inicio</a><span aria-hidden="true">›</span
+          ><a href="#projects">Proyectos</a><span aria-hidden="true">›</span
+          ><span id="current-category">Todas las categorías</span>
+        </nav>
+
+        <div class="section-heading">
+          <h2 id="projects-title">¿Quieres ver mis proyectos?</h2>
         </div>
-        <ul class="nav-menu">
-            <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i><span>Inicio</span></a></li>
-            <li><a href="#about" class="nav-link"><i class="fas fa-user"></i><span>Sobre mí</span></a></li>
-            <li><a href="#skills" class="nav-link"><i class="fas fa-code"></i><span>Skills</span></a></li>
-            <li><a href="#projects" class="nav-link"><i class="fas fa-rocket"></i><span>Proyectos</span></a></li>
-            <li><a href="#analytics" class="nav-link"><i class="fas fa-chart-bar"></i><span>Analytics</span></a></li>
-            <li><a href="#contact" class="nav-link"><i class="fas fa-paper-plane"></i><span>Contacto</span></a></li>
-        </ul>
-    </nav>
+        <div class="feed-toolbar">
+          <div aria-label="Mostrar proyectos" class="feed-filters" role="group">
+            <button
+              aria-pressed="true"
+              class="feed-filter is-active"
+              data-view="all"
+              type="button"
+            >
+              Todos</button
+            ><button
+              aria-pressed="false"
+              class="feed-filter"
+              data-view="featured"
+              type="button"
+            >
+              Destacados
+            </button>
+          </div>
 
-    <!-- ========== BOTÓN MENÚ MÓVIL ========== -->
-    <div class="mobile-menu-toggle">
-        <i class="fas fa-bars"></i>
-    </div>
-
-    <main>
-        <!-- ========== HERO SECTION - IMPACTO VISUAL ========== -->
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <div class="hero-badge">
-                    <span class="badge-dot"></span>
-                    <span>Disponible para proyectos!</span>
-                </div>
-                <h1 class="hero-title">
-                    <span class="hero-title-line">Luis De Avila</span>
-                    <span class="hero-title-gradient">Backend & IA</span>
-                </h1>
-                <p class="hero-description">
-                    Estudiante de Ingeniería en Sistemas · 9no semestre · USC<br>
-                    Transformando ideas en una arquitectura limpia y escalable!
-                </p>
-                <div class="hero-cta">
-                    <a href="#projects" class="btn btn-primary">
-                        Mira mis proyectos!
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                    <a href="#contact" class="btn btn-outline">
-                        Contáctame!
-                    </a>
-                </div>
-                <div class="hero-stats">
-                    <div class="hero-stat">
-                        <span class="hero-stat-number">2+</span>
-                        <span class="hero-stat-label">años codeando</span>
-                    </div>
-                    <div class="hero-stat">
-                        <span class="hero-stat-number">4+</span>
-                        <span class="hero-stat-label">años estudiando</span>
-                    </div>
-                    <div class="hero-stat">
-                        <span class="hero-stat-number">∞</span>
-                        <span class="hero-stat-label">por aprender</span>
-                    </div>
-                </div>
+          <div class="feed-tools">
+            <div class="category-control">
+              <label class="visually-hidden" for="project-category"
+                >Filtrar proyectos por categoría</label
+              ><select id="project-category" name="category">
+                <option value="all">Todas las categorías</option>
+                <option value="ai">IA y datos</option>
+                <option value="backend">Backend y automatización</option>
+                <option value="systems">Sistemas y videojuegos</option>
+                <option value="tools">Herramientas y código abierto</option>
+              </select>
             </div>
-            <div class="hero-scroll">
-                <span>Scroll</span>
-                <i class="fas fa-chevron-down"></i>
-            </div>
-        </section>
-
-        <!-- ========== ABOUT - DISEÑO EDITORIAL ========== -->
-        <section id="about" class="about">
-            <div class="container">
-                <h2 class="section-title">Sobre mí</h2>
-                <div class="about-grid">
-                    <div class="about-card about-card-large">
-                        <div class="about-card-content">
-                            <span class="about-tag">ingeniería · sistemas</span>
-                            <h3>9no semestre · USC</h3>
-                            <p class="about-text-large">
-                                Interesado en el <span class="gradient-text">desarrollo backend</span> con Python y JavaScript. 
-                                Me apasiona crear scripts eficientes.
-                                Con gusto de pensar, crear y desarrollar ideas, amante de probar limites y de la 
-                                <span class="gradient-text">inteligencia artificial</span>.
-                            </p>
-                            <p class="about-text-large">
-                                Disfruto resolver problemas usando una arquitectura limpia y organizada
-                                para que otros puedan entender y usar mis proyectos, con afinidad al trabajo en equipo.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="about-card about-card-small">
-                        <div class="about-card-content">
-                            <h4><i class="fas fa-heart" style="color: var(--primary);"></i> Intereses</h4>
-                            <ul class="about-list">
-                                <li>Inteligencia Artificial</li>
-                                <li>Data Engineering</li>
-                                <li>Trabajo en equipo</li>
-                                <li>Arquitectura limpia</li>
-                                <li>Bases de datos</li>
-                                <li>Backend</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="about-card about-card-small">
-                        <div class="about-card-content">
-                            <h4><i class="fas fa-globe" style="color: var(--primary);"></i> Idiomas</h4>
-                            <ul class="about-list">
-                                <li>🇪🇸 Español · Nativo</li>
-                                <li>🇬🇧 Inglés · Intermedio</li>
-                            </ul>
-                        </div>
-                    </div>
+            <span
+              aria-live="polite"
+              class="result-count"
+              id="result-count"
+              role="status"
+              >10 proyectos</span
+            >
+          </div>
+        </div>
+        <div class="active-search" hidden="" id="active-search">
+          <span id="filter-description"></span
+          ><button class="text-button" id="clear-filters" type="button">
+            Limpiar filtros
+          </button>
+        </div>
+        <noscript
+          ><p class="notice">
+            Puedes explorar todos los proyectos y sus enlaces. Activa JavaScript
+            para usar la búsqueda y los filtros.
+          </p></noscript
+        >
+        <div class="project-feed" id="project-feed">
+          <div class="featured-projects">
+            <article
+              aria-labelledby="title-diabot"
+              class="project-card is-featured"
+              data-category="ai"
+              data-featured="true"
+              id="project-diabot"
+              tabindex="-1"
+            >
+              <figure class="project-visual visual-diabot">
+                <div
+                  aria-label="Proceso: Chat, FastAPI, IA"
+                  class="visual-flow"
+                  role="img"
+                >
+                  <span class="flow-node"
+                    ><span aria-hidden="true" class="flow-glyph">{ }</span
+                    ><span>Chat</span></span
+                  ><span aria-hidden="true" class="flow-connector"></span
+                  ><span class="flow-node"
+                    ><span aria-hidden="true" class="flow-glyph">&lt;/&gt;</span
+                    ><span>FastAPI</span></span
+                  ><span aria-hidden="true" class="flow-connector"></span
+                  ><span class="flow-node"
+                    ><span aria-hidden="true" class="flow-glyph">✳</span
+                    ><span>IA</span></span
+                  >
                 </div>
-            </div>
-        </section>
-
-        <!-- ========== SKILLS - TARJETAS CON GLASSMORPHISM ========== -->
-        <section id="skills" class="skills">
-            <div class="container">
-                <h2 class="section-title">Skills</h2>
-                <div class="skills-showcase">
-                    <div class="skill-category">
-                        <h3>Backend</h3>
-                        <div class="skill-items">
-                            <div class="skill-item glass-card">
-                                <i class="fab fa-python"></i>
-                                <span>Python</span>
-                            </div>
-                            <div class="skill-item glass-card">
-                                <i class="fab fa-js"></i>
-                                <span>JavaScript</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill-category">
-                        <h3>Bases de datos</h3>
-                        <div class="skill-items">
-                            <div class="skill-item glass-card">
-                                <i class="fas fa-database"></i>
-                                <span>MySQL</span>
-                            </div>
-                            <div class="skill-item glass-card">
-                                <i class="fas fa-database"></i>
-                                <span>PostgreSQL</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill-category">
-                        <h3>IA / Machine Learning</h3>
-                        <div class="skill-items">
-                            <div class="skill-item glass-card">
-                                <i class="fas fa-brain"></i>
-                                <span>PyTorch</span>
-                            </div>
-                            <div class="skill-item glass-card">
-                                <i class="fas fa-robot"></i>
-                                <span>TensorFlow</span>
-                            </div>
-                            <div class="skill-item glass-card">
-                                <i class="fas fa-database"></i>
-                                <span>Kaggle</span>
-                            </div>
-                            <div class="skill-item glass-card">
-                                <i class="fas fa-chart-line"></i>
-                                <span>Data Engineering</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill-category">
-                        <h3>Herramientas / Frameworks</h3>
-                        <div class="skill-items">
-                            <div class="skill-item glass-card">
-                                <i class="fab fa-git-alt"></i>
-                                <span>Git</span>
-                            </div>
-                            <div class="skill-item glass-card">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="1.2rem" height="1.2rem" viewBox="0 0 24 24" style="fill: #bd64e7;">
-                                    <path d="m23.693 10.706l-4.73-8.185c-.41-.71-1.417-1.294-2.24-1.294h-9.45c-.82 0-1.831.584-2.24 1.294L.306 10.706c-.41.71-.41 1.873 0 2.584l4.725 8.189c.41.71 1.417 1.294 2.24 1.294h9.455c.82 0 1.826-.584 2.24-1.294l4.726-8.19c.41-.71.41-1.873 0-2.583zM10.976 5.755c0-.537.438-.975.974-.975s.975.438.975.975v5.821a.976.976 0 0 1-1.948 0zm.974 12.43a6.616 6.616 0 0 1-6.607-6.609A6.638 6.638 0 0 1 8.01 6.272a.866.866 0 0 1 1.214.18a.866.866 0 0 1-.178 1.213a4.876 4.876 0 0 0 5.812 7.827a4.875 4.875 0 0 0 1.967-3.916a4.897 4.897 0 0 0-1.986-3.925a.87.87 0 0 1-.183-1.214a.87.87 0 0 1 1.214-.183a6.631 6.631 0 0 1 2.687 5.322a6.613 6.613 0 0 1-6.608 6.608"/>
-                                </svg>
-                                <span>Spring Boot</span>
-                            </div>
-                            <div class="skill-item glass-card">
-                                <i class="fab fa-react"></i>
-                                <span>React Native</span>
-                            </div>
-                            <div class="skill-item glass-card">
-                                <i class="fas fa-chart-bar"></i>
-                                <span>Power BI</span>
-                            </div>
-                        </div>
-                    </div>
+                <figcaption>
+                  WhatsApp / Telegram · alertas y panel médico
+                </figcaption>
+              </figure>
+              <div class="project-header">
+                <h3 id="title-diabot">
+                  <a
+                    href="https://github.com/diabotTeam/Diabot"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Diabot</a
+                  >
+                </h3>
+                <div class="featured-label">
+                  <span aria-hidden="true" class="featured-star">★</span
+                  ><span>Proyecto destacado</span>
                 </div>
-            </div>
-        </section>
-
-        <!-- ========== PROYECTOS - GRID CINEMATOGRÁFICO ========== -->
-        <section id="projects" class="projects">
-            <div class="container">
-                <h2 class="section-title">Proyectos</h2>
-                <div class="projects-grid">
-
-                    <!-- PROYECTO: FincaApp - Gestión Agrícola -->
-                    <div class="project-card glass-card">
-                        <div class="project-icon">
-                            <i class="fas fa-tractor"></i>
-                        </div>
-                        <h3>FincaApp</h3>
-                        <p>Aplicativo diseñado para mi papá cumpliendo las necesidades básicas de su finca, hecha en base a sus requerimientos. Desarrollada en Spring Boot.</p>
-                        <div class="project-tech">
-                            <span>Spring Boot</span>
-                            <span>Java</span>
-                            <span>Thymeleaf</span>
-                            <span>Maven</span>
-                        </div>
-                        <div class="project-footer">
-                            <a href="https://github.com/Luxury213/fincaapp" target="_blank" class="project-link">
-                                <i class="fab fa-github"></i>
-                                <span>Código</span>
-                            </a>
-                            <a href="https://fincaapp-1.onrender.com" target="_blank" class="project-link">
-                                <i class="fas fa-external-link-alt"></i>
-                                <span>Demo</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- PROYECTO: hand2emoji - Detección de Emojis con la Mano -->
-                    <div class="project-card glass-card">
-                        <div class="project-icon">
-                            <i class="fas fa-hand-peace"></i>
-                        </div>
-                        <h3>hand2emoji</h3>
-                        <p>Aplicación de visión por computadora que detecta gestos de la mano en tiempo real usando OpenCV y MediaPipe, y los traduce a emojis.</p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>OpenCV</span>
-                            <span>MediaPipe</span>
-                            <span>Computer Vision</span>
-                        </div>
-                        <div class="project-footer">
-                            <a href="https://github.com/Luxury213/hand2emoji" target="_blank" class="project-link">
-                                <i class="fab fa-github"></i>
-                                <span>Código</span>
-                            </a>
-                            <a href="https://luxury213.github.io/hand2emoji/" target="_blank" class="project-link">
-                                <i class="fas fa-external-link-alt"></i>
-                                <span>Demo</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- PROYECTO: Push It - Extensión Visual para Git en VS Code -->
-                    <div class="project-card glass-card">
-                        <div class="project-icon">
-                            <i class="fas fa-rocket"></i>
-                        </div>
-                        <h3>Push It</h3>
-                        <p>Extensión open source para VS Code que añade una interfaz visual para Git. Haz commits, push y pull sin usar la terminal, con un diseño en tonos morados.</p>
-                        <div class="project-tech">
-                            <span>TypeScript</span>
-                            <span>VS Code API</span>
-                            <span>Git</span>
-                            <span>Open Source</span>
-                        </div>
-                        <div class="project-footer">
-                            <a href="https://github.com/Luxury213/push-it" target="_blank" class="project-link">
-                                <i class="fab fa-github"></i>
-                                <span>Código</span>
-                            </a>
-                            <a href="https://marketplace.visualstudio.com/items?itemName=LuisDeAvilaPushIt.push-it" target="_blank" class="project-link">
-                                <i class="fas fa-external-link-alt"></i>
-                                <span>Marketplace</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- PROYECTO: OncaScan - Detector de Cáncer con IA -->
-                    <div class="project-card glass-card">
-                        <div class="project-icon">
-                            <i class="fas fa-lungs"></i>
-                        </div>
-                        <h3>OncaScan</h3>
-                        <p>Sistema inteligente de apoyo a la detección temprana de cáncer de pulmón. Me desempeñé como <strong>ingeniero de datos</strong> y entrené el modelo de IA con PyTorch sobre datasets de Kaggle.</p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>PyTorch</span>
-                            <span>FastAPI</span>
-                            <span>Kaggle</span>
-                            <span>Data Engineering</span>
-                            <span>Next.js</span>
-                            <span>Supabase</span>
-                        </div>
-                        <div class="project-footer">
-                            <a href="https://github.com/ProyectoBenditos/Benditos_cancer_detector" target="_blank" class="project-link">
-                                <i class="fab fa-github"></i>
-                                <span>Código</span>
-                            </a>
-                            <a href="https://benditos-cancer-detector.vercel.app" target="_blank" class="project-link">
-                                <i class="fas fa-external-link-alt"></i>
-                                <span>Demo</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- PROYECTO: BillarMania - Juego de Billar Móvil -->
-                    <div class="project-card glass-card">
-                        <div class="project-icon">
-                            <i class="fas fa-circle"></i>
-                        </div>
-                        <h3>BillarMania</h3>
-                        <p>Juego de billar para móvil estilo Balatro con mecánica por rondas. Física realista de bolas, controles táctiles y progresión de dificultad. Desarrollado con React Native y Expo.</p>
-                        <div class="project-tech">
-                            <span>React Native</span>
-                            <span>Expo</span>
-                            <span>TypeScript</span>
-                        </div>
-                        <div class="project-footer">
-                            <a href="https://github.com/Luxury213/BillarMania" target="_blank" class="project-link">
-                                <i class="fab fa-github"></i>
-                                <span>Código</span>
-                            </a>
-                        </div>
-                    </div>
-
+              </div>
+              <p class="project-premise">Tesis de grado · Salud digital</p>
+              <p class="project-description">
+                Proyecto de tesis en Ingeniería en Sistemas (USC). Chatbot para
+                que pacientes con diabetes registren sus datos desde WhatsApp o
+                Telegram, con alertas automáticas, predicción de riesgo con IA y
+                panel médico.
+              </p>
+              <div class="project-footer">
+                <a
+                  aria-label="Código de Diabot"
+                  href="https://github.com/diabotTeam/Diabot"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Código</a
+                >
+                <details class="project-details">
+                  <summary>Tecnologías</summary>
+                  <ul aria-label="Tecnologías de Diabot" class="project-tech">
+                    <li>Python</li>
+                    <li>FastAPI</li>
+                    <li>Rasa</li>
+                    <li>scikit-learn</li>
+                    <li>Supabase</li>
+                    <li>React</li>
+                    <li>n8n</li>
+                  </ul>
+                </details>
+              </div>
+            </article>
+            <article
+              aria-labelledby="title-oncascan"
+              class="project-card is-featured"
+              data-category="ai"
+              data-featured="true"
+              id="project-oncascan"
+              tabindex="-1"
+            >
+              <figure class="project-visual visual-oncascan">
+                <div
+                  aria-label="Proceso: Datos, PyTorch, Modelo"
+                  class="visual-flow"
+                  role="img"
+                >
+                  <span class="flow-node"
+                    ><span aria-hidden="true" class="flow-glyph">[ ]</span
+                    ><span>Datos</span></span
+                  ><span aria-hidden="true" class="flow-connector"></span
+                  ><span class="flow-node"
+                    ><span aria-hidden="true" class="flow-glyph">✳</span
+                    ><span>PyTorch</span></span
+                  ><span aria-hidden="true" class="flow-connector"></span
+                  ><span class="flow-node"
+                    ><span aria-hidden="true" class="flow-glyph">{ }</span
+                    ><span>Modelo</span></span
+                  >
                 </div>
-            </div>
-        </section>
-
-        <!-- ========== ANALYTICS - POWER BI ========== -->
-        <section id="analytics" class="analytics">
-            <div class="container">
-                <h2 class="section-title">Analytics</h2>
-                <p class="analytics-subtitle">
-                    Análisis de datos e inteligencia de negocios · 
-                    <span class="gradient-text">Certificado en Power BI · MinTIC</span>
-                    <i class="fas fa-certificate" style="color: var(--primary); margin-left: 0.4rem;"></i>
-                </p>
-                <div class="analytics-card glass-card">
-                    <div class="analytics-header">
-                        <div class="analytics-icon">
-                            <i class="fas fa-chart-bar"></i>
-                        </div>
-                        <div>
-                            <h3>Dashboard · Proyecto Final</h3>
-                            <span class="analytics-tag">Power BI · Data Visualization</span>
-                        </div>
-                    </div>
-                    <div class="powerbi-wrapper">
-                        <iframe 
-                            title="Proyecto final power bi" 
-                            width="100%" 
-                            height="541" 
-                            src="https://app.powerbi.com/reportEmbed?reportId=c42bc0dc-fa06-4488-b9e2-b190dd4d51f4&autoAuth=true&ctid=47e962fd-bc3b-4eed-b1b8-d70eee9acd65" 
-                            frameborder="0" 
-                            allowFullScreen="true"
-                            style="border-radius: 12px; display: block;">
-                        </iframe>
-                    </div>
-                    <p class="analytics-desc">
-                        Dashboard interactivo desarrollado como proyecto final del curso de Power Bi realizado como requisito en un curso de la Universidad Santiago de Cali Incluye visualizaciones avanzadas, filtros dinámicos y 
-                        análisis de KPIs orientados a la toma de decisiones basada en datos.
-                    </p>
+                <figcaption>
+                  Kaggle · entrenamiento y apoyo a la detección
+                </figcaption>
+              </figure>
+              <div class="project-header">
+                <h3 id="title-oncascan">
+                  <a
+                    href="https://github.com/ProyectoBenditos/Benditos_cancer_detector"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >OncaScan</a
+                  >
+                </h3>
+                <div class="featured-label">
+                  <span aria-hidden="true" class="featured-star">★</span
+                  ><span>Proyecto destacado</span>
                 </div>
-            </div>
-        </section>
+              </div>
+              <p class="project-premise">Ingeniería de datos · IA aplicada</p>
+              <p class="project-description">
+                Sistema inteligente de apoyo a la detección temprana de cáncer
+                de pulmón. Me desempeñé como
+                <strong>ingeniero de datos</strong> y entrené el modelo de IA
+                con PyTorch sobre datasets de Kaggle.
+              </p>
+              <div class="project-footer">
+                <a
+                  aria-label="Código de OncaScan"
+                  href="https://github.com/ProyectoBenditos/Benditos_cancer_detector"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Código</a
+                ><a
+                  aria-label="Demo de OncaScan"
+                  href="https://benditos-cancer-detector.vercel.app"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Demo</a
+                >
+                <details class="project-details">
+                  <summary>Tecnologías</summary>
+                  <ul aria-label="Tecnologías de OncaScan" class="project-tech">
+                    <li>Python</li>
+                    <li>PyTorch</li>
+                    <li>FastAPI</li>
+                    <li>Kaggle</li>
+                    <li>Data Engineering</li>
+                    <li>Next.js</li>
+                    <li>Supabase</li>
+                  </ul>
+                </details>
+              </div>
+            </article>
+          </div>
+          <div class="secondary-projects">
+            <article
+              aria-labelledby="title-totk"
+              class="project-card"
+              data-category="systems"
+              data-featured="false"
+              id="project-totk"
+              tabindex="-1"
+            >
+              <div class="project-header">
+                <h3 id="title-totk">
+                  <a
+                    href="https://github.com/Luxury213/totk-pc-recomp"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >TOTK Recomp · Co-op</a
+                  >
+                </h3>
+              </div>
+              <p class="project-description">
+                Contribuciones al port de PC de <em>Tears of the Kingdom</em>:
+                traducción al español, corrección de un error de escala DPI en
+                el instalador y prototipo de modo cooperativo online.
+              </p>
+              <div class="project-footer">
+                <a
+                  aria-label="Código de TOTK Recomp · Co-op"
+                  href="https://github.com/Luxury213/totk-pc-recomp"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Código</a
+                >
+                <details class="project-details">
+                  <summary>Tecnologías</summary>
+                  <ul
+                    aria-label="Tecnologías de TOTK Recomp · Co-op"
+                    class="project-tech"
+                  >
+                    <li>C++</li>
+                    <li>ENet / UDP</li>
+                    <li>3D Math</li>
+                    <li>Reverse Engineering</li>
+                  </ul>
+                </details>
+              </div>
+            </article>
+            <article
+              aria-labelledby="title-mario-online"
+              class="project-card"
+              data-category="systems"
+              data-featured="false"
+              id="project-mario-online"
+              tabindex="-1"
+            >
+              <div class="project-header">
+                <h3 id="title-mario-online">
+                  <a
+                    href="https://github.com/Luxury213/Mario-Online"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Mario Online</a
+                  >
+                </h3>
+              </div>
+              <p class="project-description">
+                Modo cooperativo online para
+                <em>Mario &amp; Luigi: Superstar Saga</em> (GBA) en PC. Permite
+                conectar dos jugadores en red desde un menú integrado dentro del
+                juego.
+              </p>
+              <div class="project-footer">
+                <a
+                  aria-label="Código de Mario Online"
+                  href="https://github.com/Luxury213/Mario-Online"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Código</a
+                >
+                <details class="project-details">
+                  <summary>Tecnologías</summary>
+                  <ul
+                    aria-label="Tecnologías de Mario Online"
+                    class="project-tech"
+                  >
+                    <li>C / C++</li>
+                    <li>SDL2</li>
+                    <li>CMake</li>
+                    <li>Networking</li>
+                    <li>GBA Recomp</li>
+                  </ul>
+                </details>
+              </div>
+            </article>
+            <article
+              aria-labelledby="title-luxury-reddit"
+              class="project-card"
+              data-category="backend"
+              data-featured="false"
+              id="project-luxury-reddit"
+              tabindex="-1"
+            >
+              <div class="project-header">
+                <h3 id="title-luxury-reddit">
+                  <span class="project-name">Luxury Reddit</span>
+                </h3>
+              </div>
+              <p class="project-description">
+                Canal automatizado en Python que toma historias de Reddit, las
+                traduce, genera voz, subtítulos y miniaturas con IA, y publica
+                videos largos y Shorts/TikToks automáticamente.
+              </p>
+              <div class="project-footer">
+                <span class="pipeline-label">Pipeline Autónomo</span>
+                <details class="project-details">
+                  <summary>Tecnologías</summary>
+                  <ul
+                    aria-label="Tecnologías de Luxury Reddit"
+                    class="project-tech"
+                  >
+                    <li>Python</li>
+                    <li>Whisper</li>
+                    <li>Edge-TTS</li>
+                    <li>FFmpeg</li>
+                    <li>Playwright</li>
+                    <li>YouTube API</li>
+                    <li>Oracle Cloud</li>
+                  </ul>
+                </details>
+              </div>
+            </article>
+            <article
+              aria-labelledby="title-spotifast"
+              class="project-card"
+              data-category="tools"
+              data-featured="false"
+              id="project-spotifast"
+              tabindex="-1"
+            >
+              <div class="project-header">
+                <h3 id="title-spotifast">
+                  <a
+                    href="https://github.com/Luxury213/spotifast"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Spotifast (Open Source)</a
+                  >
+                </h3>
+              </div>
+              <p class="project-description">
+                Contribución open source en Rust al reproductor Spotifast,
+                corrigiendo un error al reproducir canciones de “Tus me gusta”.
+              </p>
+              <div class="project-footer">
+                <a
+                  aria-label="Código de Spotifast (Open Source)"
+                  href="https://github.com/Luxury213/spotifast"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Código</a
+                >
+                <details class="project-details">
+                  <summary>Tecnologías</summary>
+                  <ul
+                    aria-label="Tecnologías de Spotifast (Open Source)"
+                    class="project-tech"
+                  >
+                    <li>Rust</li>
+                    <li>Cargo</li>
+                    <li>Spotify Web API</li>
+                    <li>Open Source</li>
+                  </ul>
+                </details>
+              </div>
+            </article>
+            <article
+              aria-labelledby="title-push-it"
+              class="project-card"
+              data-category="tools"
+              data-featured="false"
+              id="project-push-it"
+              tabindex="-1"
+            >
+              <div class="project-header">
+                <h3 id="title-push-it">
+                  <a
+                    href="https://github.com/Luxury213/push-it"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Push It</a
+                  >
+                </h3>
+              </div>
+              <p class="project-description">
+                Extensión open source para VS Code que añade una interfaz visual
+                para Git. Haz commits, push y pull sin usar la terminal, con un
+                diseño en tonos morados.
+              </p>
+              <div class="project-footer">
+                <a
+                  aria-label="Código de Push It"
+                  href="https://github.com/Luxury213/push-it"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Código</a
+                ><a
+                  aria-label="Marketplace de Push It"
+                  href="https://marketplace.visualstudio.com/items?itemName=LuisDeAvilaPushIt.push-it"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Marketplace</a
+                >
+                <details class="project-details">
+                  <summary>Tecnologías</summary>
+                  <ul aria-label="Tecnologías de Push It" class="project-tech">
+                    <li>TypeScript</li>
+                    <li>VS Code API</li>
+                    <li>Git</li>
+                    <li>Open Source</li>
+                  </ul>
+                </details>
+              </div>
+            </article>
+            <article
+              aria-labelledby="title-hand2emoji"
+              class="project-card"
+              data-category="ai"
+              data-featured="false"
+              id="project-hand2emoji"
+              tabindex="-1"
+            >
+              <div class="project-header">
+                <h3 id="title-hand2emoji">
+                  <a
+                    href="https://github.com/Luxury213/hand2emoji"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >hand2emoji</a
+                  >
+                </h3>
+              </div>
+              <p class="project-description">
+                Aplicación de visión por computadora que detecta gestos de la
+                mano en tiempo real usando OpenCV y MediaPipe, y los traduce a
+                emojis.
+              </p>
+              <div class="project-footer">
+                <a
+                  aria-label="Código de hand2emoji"
+                  href="https://github.com/Luxury213/hand2emoji"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Código</a
+                ><a
+                  aria-label="Demo de hand2emoji"
+                  href="https://luxury213.github.io/hand2emoji/"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Demo</a
+                >
+                <details class="project-details">
+                  <summary>Tecnologías</summary>
+                  <ul
+                    aria-label="Tecnologías de hand2emoji"
+                    class="project-tech"
+                  >
+                    <li>Python</li>
+                    <li>OpenCV</li>
+                    <li>MediaPipe</li>
+                    <li>Computer Vision</li>
+                  </ul>
+                </details>
+              </div>
+            </article>
+            <article
+              aria-labelledby="title-fincaapp"
+              class="project-card"
+              data-category="backend"
+              data-featured="false"
+              id="project-fincaapp"
+              tabindex="-1"
+            >
+              <div class="project-header">
+                <h3 id="title-fincaapp">
+                  <a
+                    href="https://github.com/Luxury213/fincaapp"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >FincaApp</a
+                  >
+                </h3>
+              </div>
+              <p class="project-description">
+                Aplicativo diseñado para mi papá cumpliendo las necesidades
+                básicas de su finca, hecha en base a sus requerimientos.
+                Desarrollada en Spring Boot.
+              </p>
+              <div class="project-footer">
+                <a
+                  aria-label="Código de FincaApp"
+                  href="https://github.com/Luxury213/fincaapp"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Código</a
+                ><a
+                  aria-label="Demo de FincaApp"
+                  href="https://fincaapp-1.onrender.com"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Demo</a
+                >
+                <details class="project-details">
+                  <summary>Tecnologías</summary>
+                  <ul aria-label="Tecnologías de FincaApp" class="project-tech">
+                    <li>Spring Boot</li>
+                    <li>Java</li>
+                    <li>Thymeleaf</li>
+                    <li>Maven</li>
+                  </ul>
+                </details>
+              </div>
+            </article>
+            <article
+              aria-labelledby="title-billarmania"
+              class="project-card"
+              data-category="systems"
+              data-featured="false"
+              id="project-billarmania"
+              tabindex="-1"
+            >
+              <div class="project-header">
+                <h3 id="title-billarmania">
+                  <a
+                    href="https://github.com/Luxury213/BillarMania"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >BillarMania</a
+                  >
+                </h3>
+              </div>
+              <p class="project-description">
+                Juego de billar para móvil estilo Balatro con mecánica por
+                rondas. Física realista de bolas, controles táctiles y
+                progresión de dificultad. Desarrollado con React Native y Expo.
+              </p>
+              <div class="project-footer">
+                <a
+                  aria-label="Código de BillarMania"
+                  href="https://github.com/Luxury213/BillarMania"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Código</a
+                >
+                <details class="project-details">
+                  <summary>Tecnologías</summary>
+                  <ul
+                    aria-label="Tecnologías de BillarMania"
+                    class="project-tech"
+                  >
+                    <li>React Native</li>
+                    <li>Expo</li>
+                    <li>TypeScript</li>
+                  </ul>
+                </details>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="empty-state" hidden="" id="empty-state">
+          <h3>Por aquí todavía no hay respuestas.</h3>
+          <p>Prueba otra tecnología o explora todos los proyectos.</p>
+          <button class="button button-purple" id="reset-search" type="button">
+            Ver todos los proyectos
+          </button>
+        </div>
+      </section>
+      <section
+        aria-labelledby="about-title"
+        class="content-panel about-panel"
+        id="about"
+        tabindex="-1"
+      >
+        <div class="about-heading">
+          <a
+            aria-label="Ver el perfil de Luis De Avila en GitHub"
+            class="profile-monogram"
+            href="https://github.com/Luxury213"
+            rel="noopener noreferrer"
+            target="_blank"
+            >LD</a
+          >
+          <div class="about-identity">
+            <h2 id="about-title">¿Quieres conocerme mejor?</h2>
+            <p class="full-name">
+              Luis Alberto De Ávila · Ingeniería en Sistemas · USC
+            </p>
+          </div>
+        </div>
 
-        <!-- ========== CONTACTO - DISEÑO MINIMALISTA ========== -->
-        <section id="contact" class="contact">
-            <div class="container">
-                <h2 class="section-title">Contacto</h2>
-                <div class="contact-container">
-                    <div class="contact-card glass-card">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <span>Email</span>
-                                <p>luisitodam@gmail.com</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <span>Ubicación</span>
-                                <p>Cali, Colombia</p>
-                            </div>
-                        </div>
-                        <div class="contact-social" style="display: flex; justify-content: center; margin-top: 2rem;">
-                            <a href="https://github.com/Luxury213" target="_blank" class="contact-social-link" style="display: inline-flex; align-items: center; gap: 0.8rem; padding: 1rem 2.5rem; min-width: 200px; justify-content: center;">
-                                <i class="fab fa-github"></i>
-                                <span>GitHub</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
+        <p>
+          Ya finalicé todas las materias de Ingeniería en Sistemas en la USC y
+          estoy <strong>pendiente del grado</strong>. Me enfoco en el
+          <strong>desarrollo backend</strong> con Python y JavaScript. Me
+          apasiona crear scripts eficientes, probar nuevas ideas y explorar la
+          <strong>inteligencia artificial</strong>.
+        </p>
+        <p>
+          Disfruto resolver problemas usando una arquitectura limpia y
+          organizada para que otros puedan entender y usar mis proyectos, con
+          afinidad al trabajo en equipo.
+        </p>
+        <div class="about-stats">
+          <span><strong>2+</strong> años codeando</span
+          ><span><strong>4+</strong> años de formación</span>
+        </div>
+        <div class="about-facts">
+          <span>Cali, Colombia</span
+          ><span>Español · Nativo / Inglés · Intermedio</span>
+        </div>
+      </section>
+      <section
+        aria-labelledby="skills-title"
+        class="content-panel skills-panel"
+        id="skills"
+        tabindex="-1"
+      >
+        <h2 id="skills-title">¿Con qué tecnologías trabajo?</h2>
+        <dl class="skills-list">
+          <div>
+            <dt>Backend</dt>
+            <dd>
+              <span>Python</span><span>JavaScript</span><span>FastAPI</span
+              ><span>C / C++</span>
+            </dd>
+          </div>
+          <div>
+            <dt>Bases de datos</dt>
+            <dd>
+              <span>MySQL</span><span>PostgreSQL</span><span>Supabase</span>
+            </dd>
+          </div>
+          <div>
+            <dt>IA / Machine Learning</dt>
+            <dd>
+              <span>PyTorch</span><span>TensorFlow</span
+              ><span>scikit-learn</span><span>Data Engineering</span>
+            </dd>
+          </div>
+          <div>
+            <dt>Herramientas / Frameworks</dt>
+            <dd>
+              <span>Git</span><span>Spring Boot</span><span>React Native</span
+              ><span>Power BI</span>
+            </dd>
+          </div>
+        </dl>
+      </section>
+      <section
+        aria-labelledby="analytics-title"
+        class="content-panel analytics-panel"
+        id="analytics"
+        tabindex="-1"
+      >
+        <h2 id="analytics-title">¿Qué cuentan mis datos?</h2>
+        <div class="analytics-header">
+          <h3>Dashboard · Proyecto Final</h3>
+          <span class="certificate-label"
+            >Certificado Power BI · MinTIC / USC</span
+          >
+        </div>
+        <div class="powerbi-wrapper">
+          <iframe
+            allowfullscreen=""
+            height="541"
+            loading="lazy"
+            src="https://app.powerbi.com/reportEmbed?reportId=c42bc0dc-fa06-4488-b9e2-b190dd4d51f4&amp;autoAuth=true&amp;ctid=47e962fd-bc3b-4eed-b1b8-d70eee9acd65"
+            title="Proyecto final Power BI de Luis De Avila"
+            width="100%"
+          ></iframe>
+        </div>
+        <p class="analytics-desc">
+          Dashboard interactivo desarrollado como proyecto final del curso de
+          Power BI realizado como requisito en un curso de la Universidad
+          Santiago de Cali. Incluye visualizaciones avanzadas, filtros dinámicos
+          y análisis de KPIs orientados a la toma de decisiones basada en datos.
+        </p>
+        <a
+          class="external-text-link"
+          href="https://app.powerbi.com/reportEmbed?reportId=c42bc0dc-fa06-4488-b9e2-b190dd4d51f4&amp;autoAuth=true&amp;ctid=47e962fd-bc3b-4eed-b1b8-d70eee9acd65"
+          rel="noopener noreferrer"
+          target="_blank"
+          >Abrir informe en otra pestaña</a
+        >
+      </section>
+      <section
+        aria-labelledby="contact-title"
+        class="contact-panel"
+        id="contact"
+        tabindex="-1"
+      >
+        <h2 id="contact-title">¿Tienes una idea en mente?</h2>
+        <p>Disponible para proyectos. Hablemos.</p>
+        <div class="contact-email-row">
+          <a class="contact-email" href="mailto:luisitodam@gmail.com"
+            >luisitodam@gmail.com</a
+          ><button
+            aria-label="Copiar correo electrónico"
+            class="copy-button"
+            hidden=""
+            id="copy-email"
+            type="button"
+          >
+            <svg aria-hidden="true" class="icon">
+              <use href="#icon-copy"></use>
+            </svg>
+          </button>
+        </div>
+        <span
+          aria-live="polite"
+          class="copy-status"
+          id="copy-status"
+          role="status"
+        ></span>
+        <div class="contact-bottom">
+          <span>Cali, Colombia</span
+          ><a
+            href="https://github.com/Luxury213"
+            rel="noopener noreferrer"
+            target="_blank"
+            >GitHub / Luxury213</a
+          >
+        </div>
+      </section>
     </main>
-
-    <!-- ========== FOOTER ========== -->
-    <footer>
-        <p>© 2026 Luis De Avila</p>
+    <footer class="site-width site-footer">
+      <p>© 2026 Luis De Avila</p>
     </footer>
-
-    <script src="js/main.js"></script>
-
-    <!-- ========== ESTILOS ADICIONALES PARA ANALYTICS ========== -->
-    <style>
-        /* ── ANALYTICS SECTION ── */
-        .analytics {
-            padding: 8rem 0;
-        }
-
-        .analytics-subtitle {
-            text-align: center;
-            color: var(--text-muted, #a0a0b0);
-            margin-top: -2rem;
-            margin-bottom: 3rem;
-            font-size: 1rem;
-            letter-spacing: 0.02em;
-        }
-
-        .analytics-card {
-            padding: 2.5rem;
-            border-radius: 20px;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .analytics-header {
-            display: flex;
-            align-items: center;
-            gap: 1.2rem;
-            margin-bottom: 1.8rem;
-        }
-
-        .analytics-icon {
-            width: 52px;
-            height: 52px;
-            border-radius: 14px;
-            background: linear-gradient(135deg, var(--primary, #bd64e7), var(--secondary, #7c3aed));
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.3rem;
-            color: #fff;
-            flex-shrink: 0;
-        }
-
-        .analytics-header h3 {
-            margin: 0 0 0.3rem 0;
-            font-size: 1.2rem;
-            font-weight: 600;
-        }
-
-        .analytics-tag {
-            font-size: 0.78rem;
-            color: var(--primary, #bd64e7);
-            background: rgba(189, 100, 231, 0.1);
-            padding: 0.2rem 0.7rem;
-            border-radius: 20px;
-            border: 1px solid rgba(189, 100, 231, 0.25);
-        }
-
-        .powerbi-wrapper {
-            width: 100%;
-            border-radius: 12px;
-            overflow: hidden;
-            border: 1px solid rgba(255,255,255,0.08);
-            margin-bottom: 1.5rem;
-            background: rgba(0,0,0,0.2);
-        }
-
-        .analytics-desc {
-            color: var(--text-muted, #a0a0b0);
-            font-size: 0.93rem;
-            line-height: 1.7;
-            margin: 0;
-        }
-
-        .analytics-desc strong {
-            color: var(--primary, #bd64e7);
-        }
-
-        /* Responsive Power BI */
-        @media (max-width: 768px) {
-            .powerbi-wrapper iframe {
-                height: 320px;
-            }
-            .analytics-card {
-                padding: 1.5rem;
-            }
-        }
-    </style>
-
-</body>
+  </body>
 </html>
